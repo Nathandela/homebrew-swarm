@@ -1,6 +1,6 @@
 cask "swarm-rust" do
-  version "1.0.17"
-  sha256 "13b839297e4b1522833f27e3f94cc8d7be7626b647fe2bb565260cd28c8ad694"
+  version "1.0.18"
+  sha256 "687c2d0a0693d4c58c27b1ac0f124f7a82550faa35f99bfbd3f668156148ac33"
 
   url "https://github.com/Nathandela/swarm/releases/download/rust%2Fv#{version}/swarm-rust_#{version}_darwin_all.tar.gz"
   name "Swarm Rust"
